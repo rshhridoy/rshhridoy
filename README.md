@@ -156,7 +156,7 @@
 
 ## 🐉 Snake animation:
 
-<img src="https://github.com/rshhridoy/rshhridoy/blob/output/snake.svg" alt="Snake animation" />
+<img src="https://github.com/rshhridoy/rshhridoy/blob/main/snake.yml" alt="Snake animation" />
 
 
 ## 📊 Streak graph:
