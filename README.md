@@ -1,7 +1,6 @@
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&pause=1000&color=ffaa00&center=true&vCenter=true&width=600&lines=Hi%20I%20am%Md%20Rageb%20Shakil%20Hridoy
-;CSE%20Graduate;Daffodil%20%20International%20University;Django%20%7C%20Laravel%20Learner;Love%20Coding%20%F0%9F%95%B5"
+    src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&pause=1000&color=ffaa00&center=true&vCenter=true&width=600&lines=Hi%20I%20am%Md%20Rageb%20Shakil%20Hridoy;CSE%20Graduate;Daffodil%20%20International%20University;Django%20%7C%20Laravel%20Learner;Love%20Coding%20%F0%9F%95%B5"
   />
 </div>
 
