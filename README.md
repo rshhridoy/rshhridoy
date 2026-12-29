@@ -1,11 +1,12 @@
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&pause=1000&color=ffaa00&center=true&vCenter=true&width=600&lines=Hi%20I%20am%20Protik;CSE%20Graduate;Daffodil%20%20International%20University;Django%20%7C%20Laravel%20Learner;Love%20Coding%20%F0%9F%95%B5"
+    src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=22&pause=1000&color=ffaa00&center=true&vCenter=true&width=600&lines=Hi%20I%20am%20Md Rageb Shakil Hridoy
+;CSE%20Graduate;Daffodil%20%20International%20University;Django%20%7C%20Laravel%20Learner;Love%20Coding%20%F0%9F%95%B5"
   />
 </div>
 
 ![logo](https://github.com/rshhridoy/rshhridoy/blob/main/wallpapersden.com_anime-sad-girl-hd-developer_1400x400.png)
-<h1 align="center">Hi 👋, I'm Protik Goswami</h1>
+<h1 align="center">Hi 👋, I'm  Md Rageb Shakil Hridoy </h1>
 <h3 align="center">Computer Science and Engineering Student</h3>
 <img align="right"alt="coding"width="350"src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rshhridoy&label=Profile%20views&color=0e75b6&style=flat" alt="rshhridoy" /> </p>
@@ -102,7 +103,7 @@
 <table>
   <tr>
     <td align="center">
-      <a href="https://protikgoswami.info/" target="_blank">
+      <a href="https://###/" target="_blank">
         <img src="https://img.icons8.com/fluency/48/domain.png" width="50"/><br>
         <span style="color:red; font-weight:bold;">Website</span>
       </a>
